@@ -9,7 +9,7 @@
 
 <br>
 
-I am a bioinformatician with a background in Cell Biology, Physiology & Neuroscience, currently completing an MSc in Bioinformatics for Computational Genomics. I work at the intersection of biology and computation aiming to turn complex molecular data into biological insight.
+I am a bioinformatician with a background in Cell Biology, Physiology and Neuroscience, currently completing an MSc in Bioinformatics for Computational Genomics. I work at the intersection of biology and computation aiming to turn complex molecular data into biological insight.
  
 ### Languages and Tools
  
