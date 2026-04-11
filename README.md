@@ -1,21 +1,17 @@
+![banner](assets/banner.svg)
+
 <div align="center">
- 
-# Andrine Risøy
- 
-*Computational Genomics · Bioinformatics · Cell Biology*
- 
+
 [![Email](https://img.shields.io/badge/andrinerisoy@icloud.com-000000?style=flat-square&logo=apple&logoColor=white)](mailto:andrinerisoy@icloud.com)
 ![Norway](https://img.shields.io/badge/Norway-EF2B2D?style=flat-square&logoColor=white)
- 
+![Italy](https://img.shields.io/badge/Italy-009246?style=flat-square&logoColor=white)
 </div>
- 
+
 <br>
- 
+
 I am a bioinformatician with a background in Cell Biology, Physiology & Neuroscience, currently completing an MSc in Bioinformatics for Computational Genomics. I work at the intersection of biology and computation aiming to turn complex molecular data into biological insight.
  
-<br>
- 
-### Languages & Tools
+### Languages and Tools
  
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
