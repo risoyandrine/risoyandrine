@@ -1,0 +1,41 @@
+<svg width="100%" viewBox="0 0 880 160" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Andrine Risøy — Bioinformatics banner</title>
+<desc>A minimalist double helix illustration with name and tagline</desc>
+<style>
+  .strand1 { fill: none; stroke: #276DC3; stroke-width: 2.5; stroke-linecap: round; }
+  .strand2 { fill: none; stroke: #3EAE2B; stroke-width: 2.5; stroke-linecap: round; }
+  .bp { stroke-width: 1.2; stroke-linecap: round; opacity: 0.5; }
+  .node1 { fill: #276DC3; }
+  .node2 { fill: #3EAE2B; }
+  .title { font-family: Georgia, serif; font-size: 32px; font-weight: 400; fill: #1a1a1a; letter-spacing: -0.01em; }
+  .sub { font-family: Georgia, serif; font-size: 14px; fill: #555; letter-spacing: 0.04em; font-style: italic; }
+  .mono { font-family: 'SF Mono', 'Fira Code', monospace; font-size: 11px; fill: #888; letter-spacing: 0.08em; }
+</style>
+ 
+<g transform="translate(20, 0)">
+  <path class="strand1" d="M0,80 C10,40 30,40 40,80 C50,120 70,120 80,80 C90,40 110,40 120,80 C130,120 150,120 160,80 C170,40 190,40 200,80 C210,120 230,120 240,80 C250,40 270,40 280,80"/>
+  <path class="strand2" d="M0,80 C10,120 30,120 40,80 C50,40 70,40 80,80 C90,120 110,120 120,80 C130,40 150,40 160,80 C170,120 190,120 200,80 C210,40 230,40 240,80 C250,120 270,120 280,80"/>
+ 
+  <line class="bp" x1="25" y1="44" x2="25" y2="116" stroke="#276DC3"/>
+  <line class="bp" x1="55" y1="68" x2="55" y2="92" stroke="#888"/>
+  <line class="bp" x1="85" y1="44" x2="85" y2="116" stroke="#3EAE2B"/>
+  <line class="bp" x1="135" y1="44" x2="135" y2="116" stroke="#276DC3"/>
+  <line class="bp" x1="165" y1="68" x2="165" y2="92" stroke="#888"/>
+  <line class="bp" x1="215" y1="44" x2="215" y2="116" stroke="#3EAE2B"/>
+  <line class="bp" x1="245" y1="68" x2="245" y2="92" stroke="#888"/>
+  <line class="bp" x1="265" y1="44" x2="265" y2="116" stroke="#276DC3"/>
+ 
+  <circle class="node1" cx="0" cy="80" r="4"/>
+  <circle class="node2" cx="40" cy="80" r="4"/>
+  <circle class="node1" cx="80" cy="80" r="4"/>
+  <circle class="node2" cx="120" cy="80" r="4"/>
+  <circle class="node1" cx="160" cy="80" r="4"/>
+  <circle class="node2" cx="200" cy="80" r="4"/>
+  <circle class="node1" cx="240" cy="80" r="4"/>
+  <circle class="node2" cx="280" cy="80" r="4"/>
+</g>
+ 
+<text class="title" x="460" y="65" text-anchor="middle">Andrine Risøy</text>
+<text class="sub" x="460" y="90" text-anchor="middle">Computational Genomics · Bioinformatics · Neuroscience</text>
+<text class="mono" x="460" y="115" text-anchor="middle">R · Python · Nextflow · Bioconductor · Bash</text>
+</svg>
