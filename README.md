@@ -39,6 +39,7 @@ Bioconductor ecosystem                 HPC & bash scripting
  
 🎓 **MSc Bioinformatics for Computational Genomics** *(in progress)*  
 🎓 **MSc Cell Biology, Physiology & Neuroscience**
+🎓 **BSc Bioscience**
  
 <br>
  
