@@ -9,7 +9,7 @@
 
 <br>
 
-I am a bioinformatician with a background in Cell Biology, Physiology and Neuroscience, currently completing an MSc in Bioinformatics for Computational Genomics. I work at the intersection of biology and computation aiming to turn complex molecular data into biological insight.
+I am a bioinformatics student with an MSc in Cell Biology, Physiology and Neuroscience, currently completing an MSc in Bioinformatics for Computational Genomics. I work at the intersection of biology and computation aiming to turn complex molecular data into biological insight.
  
 ### Languages and Tools
  
@@ -27,13 +27,7 @@ Gene set enrichment (GO · KEGG · GSEA) Network analysis & graph theory
 Pipeline development (Nextflow)        Machine learning · Neuroscience
 Bioconductor ecosystem                 HPC & bash scripting
 ```
- 
-### Projects
- 
-| Project | Description | Stack |
-|---|---|---|
-| [GeneExpressionAnalysis](https://github.com/risoyandrine/gene_exp_analysis_sciprog) | R package for RNA-seq preprocessing, clustering and enrichment analysis (GO · KEGG · GSEA) | R · Bioconductor |
-| [PPI Network Analysis](https://github.com/risoyandrine) | Protein-protein interaction network analysis using STRING API — computes hub proteins via centrality metrics and runs GO enrichment | Python · NetworkX |
+
  
 ### Education
  
